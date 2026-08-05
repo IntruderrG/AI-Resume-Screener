@@ -35,7 +35,7 @@ HR and recruitment teams handle hundreds of candidate applications per role, mak
 By optimizing the vectorizer vocabulary size (`max_features=15000`) and utilizing sublinear term-frequency scaling alongside Stochastic Gradient Descent, the model delivers strong predictive capabilities across diverse categories:
 
 * **Model:** Stochastic Gradient Descent Classifier (`loss='log_loss'`)
-* **Overall Accuracy:** ~80.5%
+* **Overall Accuracy:** ~72%
 * **Training Time:** < 5 Seconds
 
 ---
